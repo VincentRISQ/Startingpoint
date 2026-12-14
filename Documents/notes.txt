@@ -1,2 +1,2 @@
 Version 1 : Création de contenu
-Version 2 : Ajout du dossier documents et du fichier notes.txt
+
